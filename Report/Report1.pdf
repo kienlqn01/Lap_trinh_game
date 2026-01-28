@@ -1,0 +1,27 @@
+BÁO CÁO THỰC HÀNH UNITY – AUDIO & VIDEO
+1. Mục tiêu
+Mục tiêu của bài thực hành là giúp sinh viên nắm vững hệ thống Audio và Video trong Unity, bao gồm AudioSource, AudioListener, AudioClip và VideoPlayer. Thông qua các bài lab, sinh viên hiểu cách cấu hình, điều khiển và ứng dụng âm thanh, video vào gameplay thực tế.
+2. Nội dung thực hiện
+Lab 1 – AudioSource cơ bản
+Trong bài lab này, AudioSource được gắn với AudioClip và cấu hình Play On Awake = OFF. Âm thanh được phát khi nhấn phím Space và dừng khi nhấn phím S. Kết quả cho thấy AudioSource hoạt động đúng theo input từ người dùng.
+
+Lab 2 – Audio 2D và 3D
+Thực hiện so sánh âm thanh 2D và 3D thông qua thuộc tính Spatial Blend. Âm thanh 2D phù hợp với nhạc nền và âm thanh giao diện người dùng, trong khi âm thanh 3D được sử dụng cho các đối tượng trong không gian game như tiếng súng hoặc hiệu ứng môi trường.
+
+Lab 3 – Điều khiển âm thanh toàn cục
+Sử dụng AudioListener để điều khiển âm thanh toàn bộ game. Phím M dùng để bật/tắt âm thanh (mute/unmute) và phím P để tạm dừng hoặc tiếp tục toàn bộ audio.
+
+Lab 4 – Import và tối ưu AudioClip
+Import nhiều AudioClip khác nhau như nhạc nền (BGM) và hiệu ứng âm thanh (SFX). Các AudioClip được cấu hình Load Type và Compression Format phù hợp nhằm cân bằng giữa chất lượng âm thanh và hiệu năng của game.
+
+Lab 5 – VideoPlayer cơ bản
+Import video định dạng mp4 và sử dụng VideoPlayer để phát video trong scene. Video được điều khiển bằng phím và hiển thị đúng trong quá trình chạy game.
+
+Lab 6 – Video Render Target
+Video được hiển thị thông qua RenderTexture gắn vào UI RawImage. Cách hiển thị này giúp video xuất hiện đúng ngữ cảnh trong giao diện người dùng hoặc trên đối tượng trong game.
+
+Lab 7 – Video Events & Control
+Sử dụng các sự kiện prepareCompleted và loopPointReached để xử lý logic khi video kết thúc, chẳng hạn như hiển thị UI hoặc chuyển sang scene khác.
+
+3. Mini Project – Intro Cutscene Game
+Mini project xây dựng một màn hình intro cho game bao gồm video intro và nhạc nền. Người chơi có thể nhấn nút Skip để bỏ qua video. Khi video kết thúc hoặc bị skip, game tự động chuyển sang scene gameplay. Audio và video hoạt động ổn định, không xảy ra lỗi.

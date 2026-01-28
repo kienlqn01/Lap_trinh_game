@@ -1,0 +1,21 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+UserSettings/
+
+# Package cache
+Library/PackageCache/
+
+# Build
+[Bb]uild/
+[Bb]uilds/
+
+# IDE / VS
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
